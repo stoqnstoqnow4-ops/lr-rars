@@ -1,0 +1,12 @@
+# 核心依赖（检索与实验）
+numpy>=1.24
+
+# 中文分词与繁简归一（缺失时自动降级为字符切分 / 不做繁简转换）
+jieba>=0.42
+zhconv>=1.4
+
+# 插图生成（experiments/make_figs.py）
+matplotlib>=3.7
+
+# 语料构建（tools/fetch_data.py）仅用标准库
+# 演示服务（serve.py）仅用标准库

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LR-RARS 演示系统</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>LR-RARS</h1>
+  <p class="sub">面向低资源语言的检索增强推理系统 · 维吾尔语 ⇄ 中文</p>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="query">检索演示</button>
+  <button class="tab" data-tab="metrics">实验结果</button>
+  <button class="tab" data-tab="annotate">人工评估</button>
+  <button class="tab" data-tab="about">系统概况</button>
+</nav>
+
+<main>
+  <!-- 检索演示 -->
+  <section id="query" class="panel active">
+    <div class="row">
+      <input id="q" type="text" placeholder="输入中文查询，例如：商店卖水果和蔬菜" value="商店卖水果和蔬菜">
+      <select id="mode">
+        <option value="puct">PUCT（默认）</option>
+        <option value="astar">A*</option>
+        <option value="mcts">MCTS</option>
+      </select>
+      <button id="go">检索</button>
+    </div>
+    <div class="examples">
+      示例：
+      <span class="ex">我妈妈做蛋糕</span>
+      <span class="ex">太阳从东方升起</span>
+      <span class="ex">飞机什么时候起飞</span>
+      <span class="ex">钻石是一种宝石</span>
+    </div>
+    <div id="qmeta" class="meta"></div>
+    <div id="results"></div>
+  </section>
+
+  <!-- 实验结果 -->
+  <section id="metrics" class="panel">
+    <div id="metrics-body">加载中…</div>
+  </section>
+
+  <!-- 人工评估 -->
+  <section id="annotate" class="panel">
+    <p class="hint">对系统输出的维吾尔语句打分：语义正确性（是否表达了中文问题的答案）与翻译流畅度，1~5 分。
+      标注结果写入 <code>results/human_eval_annotations.csv</code>。</p>
+    <div class="row">
+      <input id="who" type="text" placeholder="标注人姓名" value="">
+      <button id="reload-ann">刷新</button>
+      <span id="ann-progress" class="meta"></span>
+    </div>
+    <div id="ann-list"></div>
+  </section>
+
+  <!-- 系统概况 -->
+  <section id="about" class="panel">
+    <div id="about-body">加载中…</div>
+  </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+{"qid": "llm-dev-818", "did": 818, "split": "dev", "src": "llm", "query": "他是一个什么样的人？", "aug": ["那个通情达理的人是谁？", "他的性格是怎样的？"]}
+{"qid": "llm-dev-622", "did": 622, "split": "dev", "src": "llm", "query": "去年的降雪情况如何？", "aug": ["去年下了多少雪？", "去年雪下得多吗？"]}
+{"qid": "llm-dev-798", "did": 798, "split": "dev", "src": "llm", "query": "我房间里有没有电视机？", "aug": ["我的房间里有电视吗？", "电视机在我的房间里吗？"]}
+{"qid": "llm-dev-963", "did": 963, "split": "dev", "src": "llm", "query": "我平时喜欢收集什么？", "aug": ["我收集的东西来自哪里？", "我有收集娃娃的习惯吗？"]}
+{"qid": "llm-dev-1598", "did": 1598, "split": "dev", "src": "llm", "query": "我是不是学生？", "aug": ["我的身份是什么？", "我也是学生吗？"]}
+{"qid": "llm-dev-1165", "did": 1165, "split": "dev", "src": "llm", "query": "Mayuko一个人在哪里？", "aug": ["Mayuko独自待在什么地方？", "Mayuko是不是自己待在房间里？"]}
+{"qid": "llm-dev-1662", "did": 1662, "split": "dev", "src": "llm", "query": "她爱上了谁？", "aug": ["她朋友的弟弟和她是什么关系？", "她喜欢上的人是谁？"]}
+{"qid": "llm-dev-1178", "did": 1178, "split": "dev", "src": "llm", "query": "他把铅笔放到了哪里？", "aug": ["铅笔被放在了什么位置？", "铅笔最后放在哪儿了？"]}
+{"qid": "llm-dev-268", "did": 268, "split": "dev", "src": "llm", "query": "我这一辈子是什么身份？", "aug": ["我一直是个流浪者吗？", "我这一生的状态是怎样的？"]}
+{"qid": "llm-dev-906", "did": 906, "split": "dev", "src": "llm", "query": "我弟弟喜欢拍什么样的照片？", "aug": ["我弟弟爱拍什么？", "我弟弟对拍照有什么偏好？"]}
+{"qid": "llm-dev-1241", "did": 1241, "split": "dev", "src": "llm", "query": "我的邻居叫什么名字？", "aug": ["谁是我的邻居？", "我邻居的名字是什么？"]}
+{"qid": "llm-dev-659", "did": 659, "split": "dev", "src": "llm", "query": "我为什么要说谢谢？", "aug": ["我在感谢对方什么？", "这句谢谢是针对什么的？"]}
+{"qid": "llm-dev-880", "did": 880, "split": "dev", "src": "llm", "query": "我喜欢做什么？", "aug": ["我的爱好是什么？", "我平时喜欢干什么？"]}
+{"qid": "llm-dev-1254", "did": 1254, "split": "dev", "src": "llm", "query": "我偶尔觉得你是个怎样的人？", "aug": ["有时候我怎么看你的？", "你在我眼里是有趣的人吗？"]}
+{"qid": "llm-dev-893", "did": 893, "split": "dev", "src": "llm", "query": "这是不是我喜欢的类型？", "aug": ["这个类型合我心意吗？", "我喜欢这一类吗？"]}
+{"qid": "llm-dev-1588", "did": 1588, "split": "dev", "src": "llm", "query": "她为我们做了什么？", "aug": ["那顿晚餐是谁做的？", "她给我们准备了什么？"]}
+{"qid": "llm-dev-1218", "did": 1218, "split": "dev", "src": "llm", "query": "我对你的感情是什么？", "aug": ["我是不是爱上你了？", "我对你是什么感觉？"]}
+{"qid": "llm-dev-1251", "did": 1251, "split": "dev", "src": "llm", "query": "我新买了什么东西？", "aug": ["我买的那台新电器是什么？", "我最近添置了什么？"]}
+{"qid": "llm-dev-1455", "did": 1455, "split": "dev", "src": "llm", "query": "这个西瓜我们吃完了吗？", "aug": ["西瓜还剩多少？", "我们把西瓜吃光了吗？"]}
+{"qid": "llm-dev-1179", "did": 1179, "split": "dev", "src": "llm", "query": "他说话像谁？", "aug": ["他说话的方式像哪位职业的人？", "他的说话风格像什么？"]}
+{"qid": "llm-dev-1440", "did": 1440, "split": "dev", "src": "llm", "query": "火车事故中有多少人受伤？", "aug": ["那起火车事故的伤亡情况如何？", "受伤人数是多少？"]}
+{"qid": "llm-dev-826", "did": 826, "split": "dev", "src": "llm", "query": "风刮得怎么样？", "aug": ["风的强度有什么变化？", "风是越刮越大吗？"]}
+{"qid": "llm-dev-360", "did": 360, "split": "dev", "src": "llm", "query": "我要去哪个银行？", "aug": ["我需要去一趟什么地方？", "中国建设银行我要去吗？"]}
+{"qid": "llm-dev-1381", "did": 1381, "split": "dev", "src": "llm", "query": "我需要着急吗？", "aug": ["这件事我该不该急？", "你有必要催促我吗？"]}
+{"qid": "llm-dev-1483", "did": 1483, "split": "dev", "src": "llm", "query": "你让我拿它做什么？", "aug": ["这个东西的用途是什么？", "我要用它干什么？"]}
+{"qid": "llm-dev-683", "did": 683, "split": "dev", "src": "llm", "query": "今天是星期几？", "aug": ["今天是哪一天？", "今天是周六吗？"]}
+{"qid": "llm-dev-150", "did": 150, "split": "dev", "src": "llm", "query": "我们三个人是什么身份？", "aug": ["我们三个都是学生吗？", "我们几个人的身份是什么？"]}
+{"qid": "llm-dev-332", "did": 332, "split": "dev", "src": "llm", "query": "我祝你什么？", "aug": ["这句祝福语说了什么？", "我祝对方旅途如何？"]}
+{"qid": "llm-dev-797", "did": 797, "split": "dev", "src": "llm", "query": "他正在学什么？", "aug": ["他在学什么技能？", "他学开车了吗？"]}
+{"qid": "llm-dev-756", "did": 756, "split": "dev", "src": "llm", "query": "他把女儿嫁给了谁？", "aug": ["他女儿嫁给了什么职业的人？", "他女儿的丈夫是谁？"]}
+{"qid": "llm-dev-1046", "did": 1046, "split": "dev", "src": "llm", "query": "丽萨会说哪几种语言？", "aug": ["丽萨会英语和法语吗？", "丽萨掌握哪些语言？"]}
+{"qid": "llm-dev-921", "did": 921, "split": "dev", "src": "llm", "query": "她最后对这个房子是什么态度？", "aug": ["她后来喜欢上这个房子了吗？", "她对这房子的看法最后怎样？"]}
+{"qid": "llm-dev-557", "did": 557, "split": "dev", "src": "llm", "query": "这到底是怎么回事？", "aug": ["这件事其实是什么？", "这难道不是个大误会吗？"]}
+{"qid": "llm-dev-633", "did": 633, "split": "dev", "src": "llm", "query": "我想变成什么样的人？", "aug": ["我希望能像谁一样？", "我想变得多聪明？"]}
+{"qid": "llm-dev-834", "did": 834, "split": "dev", "src": "llm", "query": "车子是怎么到的？", "aug": ["一辆接一辆来的车多吗？", "车的到达情况如何？"]}
+{"qid": "llm-dev-1753", "did": 1753, "split": "dev", "src": "llm", "query": "那个弹钢琴的女孩是谁？", "aug": ["弹钢琴的人和我什么关系？", "我妹妹在做什么？"]}
+{"qid": "llm-dev-905", "did": 905, "split": "dev", "src": "llm", "query": "我喜欢做什么爱好？", "aug": ["我平时爱拍什么？", "拍照是我喜欢的事吗？"]}
+{"qid": "llm-dev-12", "did": 12, "split": "dev", "src": "llm", "query": "有一天你会对我怎样？", "aug": ["你将来会记得我吗？", "你会把我忘掉吗？"]}
+{"qid": "llm-dev-831", "did": 831, "split": "dev", "src": "llm", "query": "见到你我是什么心情？", "aug": ["我很高兴见到你吗？", "见到你我的感受如何？"]}
+{"qid": "llm-dev-720", "did": 720, "split": "dev", "src": "llm", "query": "那张CD是谁的？", "aug": ["这张光盘属于谁？", "CD是我儿子的吗？"]}
+{"qid": "llm-test-1180", "did": 1180, "split": "test", "src": "llm", "query": "我妈妈会做什么？", "aug": []}
+{"qid": "llm-test-1589", "did": 1589, "split": "test", "src": "llm", "query": "要我代你问候谁？", "aug": []}
+{"qid": "llm-test-1640", "did": 1640, "split": "test", "src": "llm", "query": "他有朋友吗？", "aug": []}
+{"qid": "llm-test-1650", "did": 1650, "split": "test", "src": "llm", "query": "维族人的饭菜怎么样？", "aug": []}
+{"qid": "llm-test-1090", "did": 1090, "split": "test", "src": "llm", "query": "我想吃什么东西？", "aug": []}
+{"qid": "llm-test-865", "did": 865, "split": "test", "src": "llm", "query": "我觉得看电视怎么样？", "aug": []}
+{"qid": "llm-test-1529", "did": 1529, "split": "test", "src": "llm", "query": "我想买点什么？", "aug": []}
+{"qid": "llm-test-102", "did": 102, "split": "test", "src": "llm", "query": "库车的杏子吃起来怎么样？", "aug": []}
+{"qid": "llm-test-146", "did": 146, "split": "test", "src": "llm", "query": "他会讲多少种语言？", "aug": []}
+{"qid": "llm-test-664", "did": 664, "split": "test", "src": "llm", "query": "寄信时别忘了做什么？", "aug": []}
+{"qid": "llm-test-747", "did": 747, "split": "test", "src": "llm", "query": "他出去多久了？", "aug": []}
+{"qid": "llm-test-429", "did": 429, "split": "test", "src": "llm", "query": "在地毯上睡觉感觉如何？", "aug": []}
+{"qid": "llm-test-161", "did": 161, "split": "test", "src": "llm", "query": "我明天有什么安排？", "aug": []}
+{"qid": "llm-test-234", "did": 234, "split": "test", "src": "llm", "query": "谁去商店？", "aug": []}
+{"qid": "llm-test-1574", "did": 1574, "split": "test", "src": "llm", "query": "那个故事我听过吗？", "aug": []}
+{"qid": "llm-test-1546", "did": 1546, "split": "test", "src": "llm", "query": "我们的母语是什么？", "aug": []}
+{"qid": "llm-test-1093", "did": 1093, "split": "test", "src": "llm", "query": "昨晚发生了什么？", "aug": []}
+{"qid": "llm-test-1729", "did": 1729, "split": "test", "src": "llm", "query": "我妹妹想对我做什么？", "aug": []}
+{"qid": "llm-test-1902", "did": 1902, "split": "test", "src": "llm", "query": "我养了几只猫？", "aug": []}
+{"qid": "llm-test-994", "did": 994, "split": "test", "src": "llm", "query": "周立波这样的喜剧演员多久出一个？", "aug": []}
+{"qid": "llm-test-985", "did": 985, "split": "test", "src": "llm", "query": "钻石属于什么？", "aug": []}
+{"qid": "llm-test-337", "did": 337, "split": "test", "src": "llm", "query": "我以前来过这里吗？", "aug": []}
+{"qid": "llm-test-1236", "did": 1236, "split": "test", "src": "llm", "query": "我有什么样的自行车？", "aug": []}
+{"qid": "llm-test-432", "did": 432, "split": "test", "src": "llm", "query": "我们和很多国家有什么往来？", "aug": []}
+{"qid": "llm-test-1642", "did": 1642, "split": "test", "src": "llm", "query": "我也想做什么？", "aug": []}
+{"qid": "llm-test-1149", "did": 1149, "split": "test", "src": "llm", "query": "四乘以二等于多少？", "aug": []}
+{"qid": "llm-test-1232", "did": 1232, "split": "test", "src": "llm", "query": "我后天为什么没空？", "aug": []}
+{"qid": "llm-test-1473", "did": 1473, "split": "test", "src": "llm", "query": "我们选他当什么？", "aug": []}
+{"qid": "llm-test-487", "did": 487, "split": "test", "src": "llm", "query": "在面包房工作的姑娘怎么样？", "aug": []}
+{"qid": "llm-test-1000", "did": 1000, "split": "test", "src": "llm", "query": "上有天堂下有什么？", "aug": []}
+{"qid": "llm-test-777", "did": 777, "split": "test", "src": "llm", "query": "京都的夏天怎么样？", "aug": []}
+{"qid": "llm-test-663", "did": 663, "split": "test", "src": "llm", "query": "你要是需要笔怎么办？", "aug": []}
+{"qid": "llm-test-931", "did": 931, "split": "test", "src": "llm", "query": "他是怎么死的？", "aug": []}
+{"qid": "llm-test-1426", "did": 1426, "split": "test", "src": "llm", "query": "你的意思我听懂了吗？", "aug": []}
+{"qid": "llm-test-1209", "did": 1209, "split": "test", "src": "llm", "query": "这些天我的视力怎么样？", "aug": []}
+{"qid": "llm-test-1342", "did": 1342, "split": "test", "src": "llm", "query": "他们一边走路一边做什么？", "aug": []}
+{"qid": "llm-test-1436", "did": 1436, "split": "test", "src": "llm", "query": "这是谁的家？", "aug": []}
+{"qid": "llm-test-1531", "did": 1531, "split": "test", "src": "llm", "query": "我计算机出了什么问题？", "aug": []}
+{"qid": "llm-test-799", "did": 799, "split": "test", "src": "llm", "query": "我小时候有什么习惯？", "aug": []}
+{"qid": "llm-test-1470", "did": 1470, "split": "test", "src": "llm", "query": "我想一个人住吗？", "aug": []}
+{"qid": "llm-test-1043", "did": 1043, "split": "test", "src": "llm", "query": "她最后有没有出事？", "aug": []}
+{"qid": "llm-test-1557", "did": 1557, "split": "test", "src": "llm", "query": "我们必须从什么方面考虑这个计划？", "aug": []}
+{"qid": "llm-test-778", "did": 778, "split": "test", "src": "llm", "query": "他有时候会来做什么？", "aug": []}
+{"qid": "llm-test-1402", "did": 1402, "split": "test", "src": "llm", "query": "我什么时候回来？", "aug": []}
+{"qid": "llm-test-1769", "did": 1769, "split": "test", "src": "llm", "query": "我原来以为他是什么性别？", "aug": []}
+{"qid": "llm-test-864", "did": 864, "split": "test", "src": "llm", "query": "他为什么没能来？", "aug": []}
+{"qid": "llm-test-471", "did": 471, "split": "test", "src": "llm", "query": "那个包是谁的？", "aug": []}
+{"qid": "llm-test-629", "did": 629, "split": "test", "src": "llm", "query": "飞机什么时候起飞？", "aug": []}
+{"qid": "llm-test-1933", "did": 1933, "split": "test", "src": "llm", "query": "你要怎么证明自己？", "aug": []}
+{"qid": "llm-test-334", "did": 334, "split": "test", "src": "llm", "query": "我祝你什么？", "aug": []}
+{"qid": "llm-test-928", "did": 928, "split": "test", "src": "llm", "query": "我喜欢您的什么？", "aug": []}
+{"qid": "llm-test-469", "did": 469, "split": "test", "src": "llm", "query": "这件事我想怎么做？", "aug": []}
+{"qid": "llm-test-1103", "did": 1103, "split": "test", "src": "llm", "query": "太阳从哪里升起从哪里落下？", "aug": []}
+{"qid": "llm-test-956", "did": 956, "split": "test", "src": "llm", "query": "我明白什么？", "aug": []}
+{"qid": "llm-test-918", "did": 918, "split": "test", "src": "llm", "query": "那时候我喜欢啤酒吗？", "aug": []}
+{"qid": "llm-test-563", "did": 563, "split": "test", "src": "llm", "query": "在瑞士有多少维族人？", "aug": []}
+{"qid": "llm-test-821", "did": 821, "split": "test", "src": "llm", "query": "我们不如怎么做？", "aug": []}
+{"qid": "llm-test-1226", "did": 1226, "split": "test", "src": "llm", "query": "比尔的朋友多吗？", "aug": []}
+{"qid": "llm-test-287", "did": 287, "split": "test", "src": "llm", "query": "抓饭肉多少钱？", "aug": []}
+{"qid": "llm-test-689", "did": 689, "split": "test", "src": "llm", "query": "他们的房子离火车站怎么样？", "aug": []}
+{"qid": "llm-test-601", "did": 601, "split": "test", "src": "llm", "query": "他明天要去哪里？", "aug": []}
